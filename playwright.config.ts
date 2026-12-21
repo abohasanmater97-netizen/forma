@@ -9,7 +9,7 @@ export default defineConfig({
     timezoneId: "Europe/London",
   },
   webServer: {
-    command: "npx vite preview --port 4187 --strictPort",
+    command: "npx vite preview --port 4187 --strictPort --bypass-lock",
     url: "http://localhost:4187",
     reuseExistingServer: false,
   },

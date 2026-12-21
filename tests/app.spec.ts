@@ -78,6 +78,7 @@ test("photo backup and validated restore with no uploads", async ({ page }) => {
   await expect(page.locator("dialog img")).toHaveCount(1);
   await page.locator("textarea").fill("Feeling stronger");
   await page.getByText("Save check-in").click();
+  await expect(page.locator("dialog")).toHaveCount(0);
   await expect(page.getByText("Feeling stronger")).toBeVisible();
   await page.getByText("Settings", { exact: true }).click();
   const [backup] = await Promise.all([
