@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.local
+.env
+.env.*
+outputs/
+forma-*.json
+*.log
+supabase/.temp/
+supabase/.branches/
+!.env.example
+.vercel/
+playwright-report/
+test-results/
+public/icon-*.png
+portable/
+Forma-web.zip
